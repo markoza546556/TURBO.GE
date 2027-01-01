@@ -1,0 +1,123 @@
+html, body {
+  margin: 0;
+  min-height: 100%;
+}
+
+/* ლურჯი გრადიენტი მთელ ეკრანზე */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #0a1628 0%, #5680dc 50%, #1e40af 100%);
+  background-attachment: fixed;
+  font-family: 'Noto Sans Georgian', sans-serif;
+}
+
+/* სამი ღილაკის მწკრივი */
+.service-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.service-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  padding: 16px;
+  border: 2px solid #2b5797;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  transition: all 0.2s ease;
+}
+
+.service-option:hover {
+  background: rgba(30, 58, 138, 0.9);
+  border-color: #3b82f6;
+}
+
+/* არჩეული ვარიანტი */
+.service-option:has(input:checked) {
+  background: #2563eb;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.4);
+  color: #fff;
+}
+
+.service-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* მობილურზე ერთ სვეტად */
+@media (max-width: 700px) {
+  .service-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.service-option a,
+.service-option a:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+.service-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  padding: 16px;
+  border: 2px solid #2b5797;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  transition: all 0.2s ease;
+}
+
+.service-option:hover {
+  background: rgba(30, 58, 138, 0.9);
+  border-color: #3b82f6;
+}
+
+.service-option:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.service-option,
+.service-option:visited,
+.service-option:hover,
+.service-option:active {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.service-option:active {
+  background: #2563eb;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.4);
+  color: #fff;
+}

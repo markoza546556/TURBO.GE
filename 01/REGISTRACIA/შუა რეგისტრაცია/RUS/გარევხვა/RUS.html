@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация автомобиля</title>
+  <link rel="stylesheet" href="RUS.css">
+</head>
+<body>
+<div class="card">
+    <h1>🚗 Бронирование мойки</h1>
+    <p class="subtitle">Заполните все поля правильно</p>
+
+    <form id="form" novalidate>
+      <div class="section-title">Личная информация</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="firstName">Имя *</label>
+          <input type="text" id="firstName" placeholder="напр.: Георгий">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="lastName">Фамилия *</label>
+          <input type="text" id="lastName" placeholder="напр.: Беридзе">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birthYear">Год рождения *</label>
+          <select id="birthYear"></select>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Номер телефона *</label>
+          <input type="tel" id="phone" placeholder="555 123 456">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">Услуга</div>
+
+      <div class="field">
+        <label for="washType">Тип мойки *</label>
+        <select id="washType">
+          <option value="">Выберите тип</option>
+          <option value="1. Наружная мойка">1. Наружная мойка</option>
+          <option value="2. Наружная мойка + пылесос">2. Наружная мойка + пылесос</option>
+          <option value="3. Двухфазная">3. Двухфазная</option>
+        </select>
+        <div class="error"></div>
+      </div>
+
+      <div class="field">
+        <label for="comment">Комментарий (максимум 500 символов)</label>
+        <textarea id="comment" maxlength="500" rows="4" placeholder="Напишите дополнительную информацию..."></textarea>
+        <div class="error"></div>
+        <div class="counter"><span id="commentCount">0</span>/500</div>
+      </div>
+
+      <div class="section-title">Информация об автомобиле</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carModel">Марка и модель *</label>
+          <input type="text" id="carModel" placeholder="напр.: Toyota Camry">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="carYear">Год выпуска *</label>
+          <select id="carYear"></select>
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carColor">Цвет автомобиля *</label>
+          <input type="text" id="carColor" placeholder="напр.: черный">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="plate">Гос. номер *</label>
+          <input type="text" id="plate" placeholder="напр.: AA-123-BB">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <button type="submit" id="submitBtn">Отправить</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+
+  <script src="RUS.Js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<!-- Главная HTML-страница.
+     Все изображения и иконки записаны здесь в SVG или CSS, ничего не загружается извне.
+     Стили: style.css. Функционал: script.js -->
+<html lang="ru">
+<head>
+  <!-- Кодировка и мобильный viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TURBO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER: логотип, меню, язык, бронирование, burger ============ -->
+  <header class="header">
+    <div class="container header__inner">
+
+      <!-- Логотип: текст + иконка (SVG) -->
+      <a href="#intro" class="logo" aria-label="TURBO главная">
+        <span class="logo__mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 16l1.5-5h11L19 16v3h-2v-2H7v2H5v-3zm2.2-6.5L8.4 7h7.2l1.2 2.5zM7.5 13.5a1 1 0 100 2 1 1 0 000-2zm9 0a1 1 0 100 2 1 1 0 000-2z"/>
+          </svg>
+        </span>
+        <span class="logo__text">TURBO</span>
+      </a>
+
+      <!-- Навигация. На мобильных открывается через burger -->
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#intro" class="nav__link">Главная</a></li>
+          <li><a href="#why" class="nav__link">Почему TURBO?</a></li>
+          <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <!-- Выпадающий список языка -->
+      <div class="lang" id="langSwitch">
+        <button class="lang__btn" id="langBtn" type="button" aria-expanded="false">
+          <span class="lang__code" id="langCode">RU</span>
+          <svg class="lang__arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+        <ul class="lang__menu">
+          <li><button type="button" data-lang="EN"><a href="./USA.html">Английский</a></button></li>
+          <li><button type="button" data-lang="GEO"><a href="./index.html">Грузинский</a></button></li>
+          <li><button type="button" data-lang="RU">Русский</button></li>
+        </ul>
+      </div>
+
+      <!-- Бронирование -->
+      <a href="./REGISTRACIA/შუა რეგისტრაცია/RUS.HTML" class="btn btn--ghost header__login">Бронирование</a>
+
+      <!-- burger: только на мобильных -->
+      <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO: заголовок, статистика, кнопки приложений, изображение ============ -->
+    <section class="hero" id="intro">
+      <div class="container hero__inner">
+
+        <div class="hero__text">
+          <h1 class="hero__title">
+            Забираем, ремонтируем<br>
+            <span class="hero__accent">и возвращаем</span>
+          </h1>
+          <p class="hero__subtitle">Не теряйте время. Вызовите TURBO</p>
+
+          <!-- Статистика -->
+          <div class="stats">
+            <div class="stat">
+              <span class="stat__value">1k+</span>
+              <span class="stat__label">отремонтированных автомобилей</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">4.9/5</span>
+              <span class="stat__label">рейтинг на Facebook</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">4.6/5</span>
+              <span class="stat__label">рейтинг в Google</span>
+            </div>
+          </div>
+
+          <!-- Кнопки приложений: текстовые, так как логотипы магазинов не загружаются извне -->
+          <div class="stores">
+            <p class="stores__title">Скачайте приложение:</p>
+            <div class="stores__links">
+              <a href="#app-store" class="store">
+                <span class="store__small">Download on the</span>
+                <span class="store__big">App Store</span>
+              </a>
+              <a href="#google-play" class="store">
+                <span class="store__small">GET IT ON</span>
+                <span class="store__big">Google Play</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <img src="./IMG/Gemini_Generated_Image_845b8d382ee1f8d2.png" alt="TURBO" class="photo">
+        <div class="hero__visual" aria-hidden="true"></div>
+
+      </div>
+    </section>
+
+    <!-- ============ Как это работает: 3 шага ============ -->
+    <section class="how">
+      <div class="container">
+        <h2 class="section-title">Как это работает</h2>
+
+        <div class="steps">
+          <!-- Шаг 1 -->
+          <article class="step">
+            <span class="step__num">Шаг 1</span>
+            <h3 class="step__name">Забираем</h3>
+            <ul class="step__list">
+              <li>Оставляете заявку</li>
+              <li>Автоассистент приезжает за автомобилем</li>
+              <li>Везём автомобиль к проверенному мастеру</li>
+            </ul>
+          </article>
+
+          <!-- Шаг 2 -->
+          <article class="step">
+            <span class="step__num">Шаг 2</span>
+            <h3 class="step__name">Ремонтируем</h3>
+            <ul class="step__list">
+              <li>Мастер проводит диагностику автомобиля</li>
+              <li>Присылает вам счёт</li>
+              <li>Если цена и условия вас устраивают, подтверждаете и оплачиваете</li>
+            </ul>
+          </article>
+
+          <!-- Шаг 3 -->
+          <article class="step">
+            <span class="step__num">Шаг 3</span>
+            <h3 class="step__name">Возвращаем</h3>
+            <ul class="step__list">
+              <li>Автоассистент возвращает отремонтированный автомобиль</li>
+              <li>Можете ехать!</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Почему TURBO: текст, кнопка, 3 преимущества ============ -->
+    <section class="why" id="why">
+      <div class="container why__inner">
+        <div class="why__text">
+          <h2 class="section-title section-title--left">Почему TURBO?</h2>
+          <p class="why__desc">
+            TURBO — правильный способ отремонтировать автомобиль. Мы сделаем ваш автомобиль как можно быстрее.
+          </p>
+          <a href="./REGISTRACIA/შუა რეგისტრაცია/RUS.HTML" class="btn btn--primary">
+            Забронировать
+          </a>
+        </div>
+
+        <!-- 3 преимущества, у каждого своя SVG-иконка -->
+        <ul class="features">
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l2.5 2M9 2h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <strong>Экономия времени</strong>
+              <p>С TURBO вы тратите всего 5 минут.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Гарантия</strong>
+              <p>На непредвиденные случаи у нас есть гарантийный фонд.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Страхование</strong>
+              <p>Ваш автомобиль застрахован, пока он находится у автоассистента.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Экспертов (автоассистентов) пока не показываем ============ -->
+    <!-- <section class="experts">
+      <div class="container">
+        <h2 class="section-title">Автоассистенты</h2>
+        <div class="experts__grid" id="expertsGrid"></div>
+      </div>
+    </section> -->
+
+    <!-- ============ Для чего можно использовать: раскрывающиеся карточки ============ -->
+    <section class="uses">
+      <div class="container">
+        <h2 class="section-title">Для чего можно использовать TURBO</h2>
+        <!-- Элемент <details> открывается без JS -->
+        <div class="uses__list">
+          <details class="use" open>
+            <summary><span class="use__icon">🎨</span>Косметический ремонт</summary>
+            <p>Если у вашего автомобиля есть внешние механические повреждения, ему нужен косметический ремонт.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">⚙️</span>Ходовая часть</summary>
+            <p>Если во время движения вы слышите посторонние звуки, это проблема ходовой части.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">🔧</span>Двигатель</summary>
+            <p>Если автомобиль не заводится или теряет мощность, это проблема двигателя.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">⚡</span>Электрика</summary>
+            <p>Фары, лампы, электрика салона и компьютерная диагностика.</p>
+          </details>
+        </div>
+        <div class="center">
+          <a href="./REGISTRACIA/შუა რეგისტრაცია/RUS.HTML" class="btn btn--primary">Вызвать автоассистента</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Отзывы: данные из script.js ============ -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title">Тысячи довольных клиентов</h2>
+        <div class="reviews__grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ Блок YouTube: видеокарточки, нарисованные через CSS ============ -->
+    <section class="blog">
+      <div class="container">
+        <h2 class="section-title">TURBO BLOG</h2>
+        <p class="blog__desc">Здравствуйте, я TURBO. Присоединяйтесь к нам.</p>
+
+        <div class="center">
+          <a href="#youtube" class="btn btn--primary">Канал на YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: аккордеон, данные из script.js ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq__inner">
+        <h2 class="section-title section-title--left">Часто задаваемые вопросы</h2>
+        <div class="faq__list" id="faqList"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+
+      <div>
+        <h3 class="footer__title">Контакты</h3>
+        <ul class="footer__list">
+          <li><a href="tel:+995322073000">+995 555 46 73 46</a></li>
+          <li><a href="#messenger">Messenger</a></li>
+          <li><a href="#mail">Email</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Часы работы</h3>
+        <p>Ежедневно: 9:00 – 21:00</p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Компания</h3>
+        <ul class="footer__list">
+          <li><a href="#why">Почему TURBO</a></li>
+          <li><a href="#terms">Условия использования</a></li>
+          <li><a href="#privacy">Политика конфиденциальности</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© TURBO.ge — все права защищены</p>
+        <div class="socials">
+          <a href="#fb" aria-label="Facebook">f</a>
+          <a href="#yt" aria-label="YouTube">▶</a>
+          <a href="#ig" aria-label="Instagram">◎</a>
+          <a href="#tt" aria-label="TikTok">♪</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="RUS.js"></script>
+</body>
+</html>

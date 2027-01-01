@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>მანქანის რეგისტრაცია</title>
+  <link rel="stylesheet" href="NIK.css">
+</head>
+<body>
+<div class="card">
+    <h1>🚗 გარეცხვის დაჯავშნა</h1>
+    <p class="subtitle">შეავსეთ ყველა ველი სწორად</p>
+
+    <form id="form" novalidate>
+      <div class="section-title">პირადი ინფორმაცია</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="firstName">სახელი *</label>
+          <input type="text" id="firstName" placeholder="მაგ: გიორგი">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="lastName">გვარი *</label>
+          <input type="text" id="lastName" placeholder="მაგ: ბერიძე">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birthYear">დაბადების წელი *</label>
+          <select id="birthYear"></select>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">ტელეფონის ნომერი *</label>
+          <input type="tel" id="phone" placeholder="555 123 456">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">მომსახურება</div>
+
+      <div class="field">
+        <label for="washType">გარეცხვის ტიპი *</label>
+        <select id="washType">
+          <option value="">აირჩიეთ ტიპი</option>
+          <option value="1. გარედან გარეცხვა">1. გარედან გარეცხვა</option>
+          <option value="2. გარედან გარეცხვა + მტვერსასრუტი">2. გარედან გარეცხვა + მტვერსასრუტი</option>
+          <option value="3. ორ ფაზიანი">3. ორ ფაზიანი</option>
+        </select>
+        <div class="error"></div>
+      </div>
+
+      <div class="field">
+        <label for="comment">კომენტარი (მაქსიმუმ 500 სიმბოლო)</label>
+        <textarea id="comment" maxlength="500" rows="4" placeholder="დაწერეთ დამატებითი ინფორმაცია..."></textarea>
+        <div class="error"></div>
+        <div class="counter"><span id="commentCount">0</span>/500</div>
+      </div>
+
+      <div class="section-title">მანქანის ინფორმაცია</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carModel">მარკა და მოდელი *</label>
+          <input type="text" id="carModel" placeholder="მაგ: Toyota Camry">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="carYear">გამოშვების წელი *</label>
+          <select id="carYear"></select>
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carColor">მანქანის ფერი *</label>
+          <input type="text" id="carColor" placeholder="მაგ: შავი">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="plate">სახელმწიფო ნომერი *</label>
+          <input type="text" id="plate" placeholder="მაგ: AA-123-BB">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <button type="submit" id="submitBtn">გაგზავნა</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+
+  <script src="NIK.Js"></script>
+</body>
+</html>

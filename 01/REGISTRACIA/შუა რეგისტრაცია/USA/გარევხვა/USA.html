@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle registration</title>
+  <link rel="stylesheet" href="./USA.css">
+</head>
+<body>
+<div class="card">
+    <h1>🚗 Car wash booking</h1>
+    <p class="subtitle">Please fill in all fields correctly</p>
+
+    <form id="form" novalidate>
+      <div class="section-title">Personal information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="firstName">First name *</label>
+          <input type="text" id="firstName" placeholder="e.g. George">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="lastName">Last name *</label>
+          <input type="text" id="lastName" placeholder="e.g. Beridze">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birthYear">Birth year *</label>
+          <select id="birthYear"></select>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number *</label>
+          <input type="tel" id="phone" placeholder="555 123 456">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">Service</div>
+
+      <div class="field">
+        <label for="washType">Wash type *</label>
+        <select id="washType">
+          <option value="">Select type</option>
+          <option value="1. Exterior wash">1. Exterior wash</option>
+          <option value="2. Exterior wash + vacuum">2. Exterior wash + vacuum</option>
+          <option value="3. Two-phase">3. Two-phase</option>
+        </select>
+        <div class="error"></div>
+      </div>
+
+      <div class="field">
+        <label for="comment">Comment (max 500 characters)</label>
+        <textarea id="comment" maxlength="500" rows="4" placeholder="Write additional information..."></textarea>
+        <div class="error"></div>
+        <div class="counter"><span id="commentCount">0</span>/500</div>
+      </div>
+
+      <div class="section-title">Vehicle information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carModel">Make and model *</label>
+          <input type="text" id="carModel" placeholder="e.g. Toyota Camry">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="carYear">Production year *</label>
+          <select id="carYear"></select>
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carColor">Vehicle color *</label>
+          <input type="text" id="carColor" placeholder="e.g. Black">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="plate">Plate number *</label>
+          <input type="text" id="plate" placeholder="e.g. AA-123-BB">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <button type="submit" id="submitBtn">Submit</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+
+  <script src="./USA.Js"></script>
+</body>
+</html>

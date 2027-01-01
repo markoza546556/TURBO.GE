@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- Main HTML file.
+     All images and icons are written here as SVG or CSS, nothing is loaded from outside.
+     Styles: style.css. Functionality: script.js -->
+<html lang="en">
+<head>
+  <!-- Encoding and mobile viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TURBO</title>
+  <link rel="stylesheet" href="USA.css">
+</head>
+<body>
+
+  <!-- ============ HEADER: logo, menu, language, login, burger ============ -->
+  <header class="header">
+    <div class="container header__inner">
+
+      <!-- Logo: text + icon (SVG) -->
+      <a href="#intro" class="logo" aria-label="TURBO home">
+        <span class="logo__mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 16l1.5-5h11L19 16v3h-2v-2H7v2H5v-3zm2.2-6.5L8.4 7h7.2l1.2 2.5zM7.5 13.5a1 1 0 100 2 1 1 0 000-2zm9 0a1 1 0 100 2 1 1 0 000-2z"/>
+          </svg>
+        </span>
+        <span class="logo__text">TURBO</span>
+      </a>
+
+      <!-- Navigation. On mobile it opens with the burger -->
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#intro" class="nav__link">Home</a></li>
+          <li><a href="#why" class="nav__link">Why Turbo?</a></li>
+          <li><a href="#reviews" class="nav__link">Reviews</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <!-- Language dropdown -->
+      <div class="lang" id="langSwitch">
+        <button class="lang__btn" id="langBtn" type="button" aria-expanded="false">
+          <span class="lang__code" id="langCode">GEO</span>
+          <svg class="lang__arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+        <ul class="lang__menu">
+          <li><button type="button" data-lang="EN">English</button></li>
+          <li><button type="button" data-lang="GEO"><a href="./index.html">Georgian</a></button></li>
+          <li><button type="button" data-lang="RU"><a href="./RUS.html"><a href="./RUS.html">Russian</a></a></button></li>
+        </ul>
+      </div>
+
+      <!-- Booking -->
+      <a href="#login" class="btn btn--ghost header__login"><a href="./REGISTRACIA/შუა რეგისტრაცია/USA.HTML">Book now</a></a>
+
+      <!-- Burger: mobile only -->
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO: title, statistics, app buttons, visual ============ -->
+    <section class="hero" id="intro">
+      <div class="container hero__inner">
+
+        <div class="hero__text">
+          <h1 class="hero__title">
+            I take it, I fix it,<br>
+            <span class="hero__accent">I bring it back</span>
+          </h1>
+          <p class="hero__subtitle">Don't waste time. Call Turbo.</p>
+
+          <!-- Statistics -->
+          <div class="stats">
+            <div class="stat">
+              <span class="stat__value">1k+</span>
+              <span class="stat__label">cars repaired</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">4.9/5</span>
+              <span class="stat__label">Facebook rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">4.6/5</span>
+              <span class="stat__label">Google rating</span>
+            </div>
+          </div>
+
+          <!-- App buttons: text-based, because we don't load store logos from outside -->
+          <div class="stores">
+            <p class="stores__title">Download the app:</p>
+            <div class="stores__links">
+              <a href="#app-store" class="store">
+                <span class="store__small">Download on the</span>
+                <span class="store__big">App Store</span>
+              </a>
+              <a href="#google-play" class="store">
+                <span class="store__small">GET IT ON</span>
+                <span class="store__big">Google Play</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero visual: car block drawn with CSS -->
+        <!-- 📷 Photo #1 (main image): save the file as images/hero.png and leave only this in place of the block: <img src="images/hero.png" alt="CARU" class="photo"> -->
+         <img src="./IMG/Gemini_Generated_Image_845b8d382ee1f8d2.png" alt="TURBO" class="photo">
+          <div class="hero__visual" aria-hidden="true">
+          <!-- <div class="visual__card">
+            <div class="visual__car">
+              <span class="visual__wheel visual__wheel--l"></span>
+              <span class="visual__wheel visual__wheel--r"></span>
+            </div>
+            <p class="visual__tag">Auto assistant is coming</p>
+          </div> -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ How it works: 3 steps ============ -->
+    <section class="how">
+      <div class="container">
+        <h2 class="section-title">How it works</h2>
+
+        <!-- 📷 Step photos: images/step1.png, images/step2.png, images/step3.png -->
+        <div class="steps">
+          <!-- Step 1 -->
+          <article class="step">
+            <!-- 📷 Photo #2: <img src="images/step1.png" alt="" class="photo"> -->
+            <span class="step__num">Step 1</span>
+            <h3 class="step__name">We pick up</h3>
+            <ul class="step__list">
+              <li>You submit a request</li>
+              <li>An auto assistant comes to pick up the car</li>
+              <li>We take the car to a trusted mechanic</li>
+            </ul>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="step">
+            <span class="step__num">Step 2</span>
+            <h3 class="step__name">We repair</h3>
+            <ul class="step__list">
+              <li>The mechanic runs a diagnostic on the car</li>
+              <li>They send you an invoice</li>
+              <li>If the price and terms are acceptable, you approve and pay</li>
+            </ul>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="step">
+            <span class="step__num">Step 3</span>
+            <h3 class="step__name">We return</h3>
+            <ul class="step__list">
+              <li>The auto assistant brings the repaired car back to you</li>
+              <li>You can drive it right away!</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Why TURBO: text, button, 3 advantages ============ -->
+    <section class="why" id="why">
+     <div class="container why__inner">
+       <div class="why__text">
+         <h2 class="section-title section-title--left">Why Turbo?</h2>
+         <p class="why__desc">
+           Turbo is the right way to repair your car. We get your car back to you as fast as possible.
+         </p>
+         <a href="./REGISTRACIA/შუა რეგისტრაცია/USA.HTML" class="btn btn--primary">
+           Book now
+         </a>
+       </div>
+
+          <!-- 📷 Photo #3 (Why TURBO image): <img src="images/why.png" alt="" class="photo"> — add it on the right side, inside why__inner -->
+
+        <!-- 3 advantages, each with its own SVG icon -->
+        <ul class="features">
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l2.5 2M9 2h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <strong>Time saving</strong>
+              <p>When you use Turbo, you spend only 5 minutes.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Guarantee</strong>
+              <p>We have a warranty fund for unforeseen situations.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Insurance</strong>
+              <p>Your vehicle is insured while it is in the auto assistant's care.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Auto assistants: cards from script.js ============ -->
+    <!-- <section class="experts">
+      <div class="container">
+        <h2 class="section-title">Auto assistants</h2>
+        <div class="experts__grid" id="expertsGrid"></div>
+      </div>
+    </section> -->
+
+    <!-- ============ What you can use it for: expandable cards ============ -->
+    <section class="uses">
+      <div class="container">
+        <h2 class="section-title">What you can use Turbo for</h2>
+        <!-- The <details> element opens without JS -->
+        <div class="uses__list">
+          <details class="use" open>
+            <summary><span class="use__icon">🎨</span>Cosmetic work</summary>
+            <p>If your car has visible mechanical damage, it needs cosmetic work.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">⚙️</span>Chassis parts</summary>
+            <p>If you hear a noise while driving, the problem is with the chassis.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">🔧</span>Engine</summary>
+            <p>If the car won't start or loses power, the problem is with the engine.</p>
+          </details>
+          <details class="use">
+            <summary><span class="use__icon">⚡</span>Electrics</summary>
+            <p>Headlights, bulbs, cabin electrics and computer diagnostics.</p>
+          </details>
+        </div>
+        <div class="center">
+          <a href="./REGISTRACIA/შუა რეგისტრაცია/USA.HTML" class="btn btn--primary">Call an auto assistant</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Reviews: from script.js ============ -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title">Thousands of satisfied customers</h2>
+        <div class="reviews__grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ YouTube block: video cards drawn with CSS ============ -->
+    <section class="blog">
+      <div class="container">
+        <h2 class="section-title">TURBO BLOG</h2>
+        <p class="blog__desc">Hello, I'm Turbo. Join us.</p>
+
+
+
+        <div class="center">
+          <a href="#youtube" class="btn btn--primary">YouTube channel</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: accordion, data from script.js ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq__inner">
+        <h2 class="section-title section-title--left">Frequently asked questions</h2>
+        <div class="faq__list" id="faqList"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+
+      <div>
+        <h3 class="footer__title">Contact</h3>
+        <ul class="footer__list">
+          <li><a href="tel:+995322073000">+995 555 46 73 46</a></li>
+          <li><a href="#messenger">Messenger</a></li>
+          <li><a href="#mail">Email</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Working hours</h3>
+        <p>Every day: 9:00 – 21:00</p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Company</h3>
+        <ul class="footer__list">
+          <li><a href="#why">Why Turbo
+          </a></li>
+          <li><a href="#terms">Terms of service</a></li>
+          <li><a href="#privacy">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© TURBO.ge — All rights reserved</p>
+        <div class="socials">
+          <a href="#fb" aria-label="Facebook">f</a>
+          <a href="#yt" aria-label="YouTube">▶</a>
+          <a href="#ig" aria-label="Instagram">◎</a>
+          <a href="#tt" aria-label="TikTok">♪</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="USA.js"></script>
+</body>
+</html>

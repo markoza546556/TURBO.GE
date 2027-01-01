@@ -1,0 +1,188 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle registration</title>
+  <link rel="stylesheet" href="./USA.css">
+</head>
+<body>
+<div class="card">
+    <h1>🚗 Service booking</h1>
+    <p class="subtitle">Please fill in all fields correctly</p>
+
+    <form id="form" novalidate>
+      <div class="section-title">Personal information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="firstName">First name *</label>
+          <input type="text" id="firstName" placeholder="e.g. George">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="lastName">Last name *</label>
+          <input type="text" id="lastName" placeholder="e.g. Beridze">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birthYear">Birth year *</label>
+          <select id="birthYear"></select>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number *</label>
+          <input type="tel" id="phone" placeholder="555 123 456">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">Vehicle information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carModel">Make and model *</label>
+          <input type="text" id="carModel" placeholder="e.g. Toyota Camry">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="carYear">Production year *</label>
+          <select id="carYear"></select>
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carColor">Vehicle color *</label>
+          <input type="text" id="carColor" placeholder="e.g. Black">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="plate">Plate number *</label>
+          <input type="text" id="plate" placeholder="e.g. AA-123-BB">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <button type="submit" id="submitBtn">Submit</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+
+  <script src="./USA.Js"></script>
+</body>
+</html> 
+
+  <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle registration</title>
+  <link rel="stylesheet" href="./NIK.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🚗 Vehicle registration</h1>
+    <p class="subtitle">Please fill in all fields correctly</p>
+
+    <form id="form" novalidate>
+      <div class="section-title">Personal information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="firstName">First name *</label>
+          <input type="text" id="firstName" placeholder="e.g. George">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="lastName">Last name *</label>
+          <input type="text" id="lastName" placeholder="e.g. Beridze">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birthYear">Birth year *</label>
+          <select id="birthYear"></select>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number *</label>
+          <input type="tel" id="phone" placeholder="555 123 456">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">Vehicle information</div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carModel">Make and model *</label>
+          <input type="text" id="carModel" placeholder="e.g. Toyota Camry">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="carYear">Production year *</label>
+          <select id="carYear"></select>
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="carColor">Vehicle color *</label>
+          <input type="text" id="carColor" placeholder="e.g. Black">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="plate">Plate number *</label>
+          <input type="text" id="plate" placeholder="e.g. AA-123-BB">
+          <div class="error"></div>
+        </div>
+      </div>
+
+      <div class="section-title">Services</div>
+
+      <div class="checkbox-group">
+        <label class="check">
+          <input type="checkbox" name="service" value="Car wash">
+          Car wash
+        </label>
+        <label class="check">
+          <input type="checkbox" name="service" value="Take car for repair">
+          Take car for repair
+        </label>
+        <label class="check">
+          <input type="checkbox" name="service" value="Transfer car from point A to point B">
+          Transfer car from point A to point B
+        </label>
+        <label class="check">
+          <input type="checkbox" name="service" value="Other">
+          Other
+        </label>
+      </div>
+      <div class="error" id="serviceError"></div>
+
+      <div class="section-title">Additional information</div>
+
+      <div class="field">
+        <label for="notes">Text (max 300 characters)</label>
+        <textarea id="notes" maxlength="300" rows="4" placeholder="Write details..."></textarea>
+        <div class="counter"><span id="notesCount">0</span>/300</div>
+      </div>
+
+      <button type="submit" id="submitBtn">Submit</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+
+  <script src="/NIK.Js"></script>
+</body>
+</html>
+ -->
